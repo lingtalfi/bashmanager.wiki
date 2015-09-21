@@ -1,3 +1,6 @@
 Welcome to the bashmanager wiki.
 
-Use the menu on the right to browse the wiki pages.
+
+[Versions History] (https://github.com/lingtalfi/bashmanager/wiki/Versions-History)
+[Task Author Cheatsheet] (https://github.com/lingtalfi/bashmanager/wiki/Task-Author-Cheatsheet)
+[Task Author Guidelines (https://github.com/lingtalfi/bashmanager/wiki/Task-Author-Guidelines)
