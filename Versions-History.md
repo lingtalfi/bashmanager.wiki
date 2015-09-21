@@ -6,6 +6,10 @@ Versions History
 
 
 
+BASH MANAGER 1.02 - 2015-09-21 20:28
+    Added mechanism for overriding task's values from command line
+
+
 BASH MANAGER 1.01 - 2015-09-21
     Added newFileName function
 
