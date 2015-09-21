@@ -1,1 +1,3 @@
-Welcome to the bashmanager wiki!
+Welcome to the bashmanager wiki.
+
+Use the menu on the right to browse the wiki pages.
