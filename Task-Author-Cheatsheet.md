@@ -39,7 +39,21 @@ variables:
                     CONFIG[_HOME]: path to the application's home
                     CONFIG[_VALUE]: the current task's value for the current project
                     
-                    
+        To override the task's value from the command line, you can use the --option-key=value format,
+        but your key must have the following format: 
+        
+            key: <_VALUE_> <taskName> <:project>?
+        
+        For instance if I want to set the value of a task named depositories to /tmp/mydepo and for all projects,
+        you can use the following option:
+            
+                --option-_VALUE_depositories=/tmp/mydep
+                
+        Now if you want to restrict this assignment to the project martin only, you can use the following:                
+        
+                --option-_VALUE_depositories:martin=/tmp/mydep
+                        
+        
                     
                     
 - CONFIG_OPTIONS
